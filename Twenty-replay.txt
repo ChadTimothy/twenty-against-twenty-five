@@ -1,0 +1,42 @@
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Checking Twenty
+replaying Twenty
+Checking Tail
+replaying Tail
+Checking Context41
+replaying Context41
+Checking Play41
+replaying Play41
+Checking Outcome41
+'Twenty.outcomes' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Outcome41
+Checking Mixed41
+replaying Mixed41
+Checking Support41
+'Twenty.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twenty.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twenty.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twenty.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Support41
+Checking Machine41
+'Twenty.Machine.machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Machine41
+Checking Digits41
+'Twenty.Digits.moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Digits41
+Checking Unit41
+'Twenty.Unit.up_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Unit41
+Checking Quotient41
+'Twenty.Quotient.exact_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twenty.Quotient.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Quotient41
+Checking Nonregular41
+'Twenty.Nonregular.equality_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twenty.Nonregular.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twenty.Nonregular.nonregular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twenty.Nonregular.short_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Nonregular41
+Checking Classification41
+'Twenty.properly_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Classification41

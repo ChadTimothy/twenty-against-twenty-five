@@ -1,0 +1,5 @@
+Local certificate passed for sizes 1 to 105.
+Additional local checks through 249 passed.
+Direct comparisons confirm size 20 = down, size 25 = up.
+81156 positions through total size 35 checked by direct play.
+Singletons through size 65 passed.
